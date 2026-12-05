@@ -76,12 +76,12 @@ export class Page {
     navigation.start();
     this.#started = true;
 
-    this.#observePagePosition();
-    this.#setupHomeWidgets();
-    this.setView(this.#initialView);
-    this.#setupProjects();
-    this.#setupContact();
-    this.#setupBlog();
+    //this.#observePagePosition();
+    //this.#setupHomeWidgets();
+    //this.setView(this.#initialView);
+    //this.#setupProjects();
+    //this.#setupContact();
+    //this.#setupBlog();
   }
 
   // Arrow syntax preserves Page as `this` when Navigation invokes the method.
